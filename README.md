@@ -30,6 +30,16 @@ I'm currently expanding my skills in **DevSecOps, automation, and secure softwar
 
 ## 🚀 Selected Projects
 
+### 🛡️ [Security Log Analyzer](https://github.com/Abdelrhmansalah78/security-log-analyzer)
+
+**Python · GitHub Actions · Bandit · Gitleaks · pip-audit**
+
+Developed a Python-based SSH log analyzer with configurable brute-force detection and four automated unit tests.
+
+Implemented GitHub Actions CI with Bandit SAST, Gitleaks secrets scanning, and pip-audit dependency vulnerability scanning. Enforced four required CI checks through GitHub branch protection and verified that a failing test blocked merging.
+
+**Release:** v1.0.0 · **Scope:** Completed educational DevSecOps project.
+
 ### 🔍 [Network Vulnerability Assessment](https://github.com/Abdelrhmansalah78/vulnerability-scan)
 
 **Nmap · Nessus · Metasploitable2**
