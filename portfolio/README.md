@@ -14,6 +14,7 @@ A curated set of **educational cybersecurity projects** by Abdelrhman Salah, a f
 
 ## Other evidence-backed projects
 
+- [Security Log Analyzer](https://github.com/Abdelrhmansalah78/security-log-analyzer)
 - [Network Vulnerability Assessment](https://github.com/Abdelrhmansalah78/vulnerability-scan) — Nmap + Nessus reports from a Metasploitable2 lab; scanner findings are not equivalent to manually confirmed vulnerabilities.
 - [Network Traffic Analysis](https://github.com/Abdelrhmansalah78/Network-Traffic-Analysis) — PCAPNG, report, and screenshot.
 - [Splunk SIEM Lab](https://github.com/Abdelrhmansalah78/SIEM-TASK) — event searches, alerts, dashboards; video evidence is linked.
